@@ -1,0 +1,48 @@
+GAN from scratch (pure Node.js, manual backprop)
+seed=42 steps=2000 batch=64 modes=4 latent=8 hidden=32 lrG=0.002 lrD=0.001
+parameters: generator=1410 discriminator=1185
+
+step    lossD    lossG
+ 200    0.6912   0.6966
+ 400    0.6906   0.6972
+ 600    0.6879   0.7038
+ 800    0.6912   0.6981
+1000    0.6930   0.6969
+1200    0.6930   0.6961
+1400    0.6938   0.6967
+1600    0.6941   0.6950
+1800    0.6941   0.6935
+2000    0.6946   0.6958
+
+generated mean  = (-0.0791, -0.0108)  target (-0.0000, 0.0000)  |error| = 0.0798
+generated std   = (1.4461, 1.5044)  target (1.4457, 1.4457)  |error| = 0.0587
+mode coverage   = 1.00  (counts within r=0.75: 396, 463, 483, 489)
+nearest-mode shares = 0.228, 0.243, 0.253, 0.276
+discriminator accuracy = 0.5140  (0.5 = perfectly fooled)
+
+ASCII scatter of 800 generated samples (O = true mode centre):
+                                                             
+                                                             
+                              :@# .                          
+                            @@@@                             
+                          *@@@                               
+                         .. @@O.                             
+                     . .       :::     .                     
+                             .   ..                          
+                                    .                        
+                :                                   :@:.     
+             .                            .       :##..      
+         #@@.:                            . .   .@@# . .     
+       .@@@O@.                               : @@O@:.   .    
+      :#@#. . .:                           .    .@@#:::.     
+         .   .  .  :                              :::.   .   
+                   .:                 .:      .              
+                 .    . .            .                       
+                        ..                                   
+                        :   :  .:                            
+                           .@@@*.   .                        
+                           .@@O#@@.                          
+                                *@@@#                        
+                               .  ..**:                      
+                                                             
+                                                             
